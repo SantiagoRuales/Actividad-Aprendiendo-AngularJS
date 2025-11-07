@@ -1,0 +1,52 @@
+.inicio-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.inicio-container > p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.ejercicios {
+  margin-top: 30px;
+}
+
+.ejercicios > h2 {
+  color: #333;
+  border-bottom: 2px solid #007bff;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+.pipe-demo {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+}
+
+.pipe-demo h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.pipe-demo p {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.pipe-demo strong {
+  color: #007bff;
+}

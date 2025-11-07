@@ -1,0 +1,15 @@
+<div class="saludo-container">
+  <h2>Ejercicio 1: Componente de Saludo</h2>
+  <div class="form-group">
+    <label for="nombre">Escribe tu nombre:</label>
+    <input 
+      id="nombre"
+      type="text" 
+      [(ngModel)]="nombre" 
+      placeholder="Ingresa tu nombre aquí"
+      class="form-control">
+  </div>
+  <div class="saludo-mensaje" *ngIf="nombre">
+    <p>Hola {{nombre}}!</p>
+  </div>
+</div>

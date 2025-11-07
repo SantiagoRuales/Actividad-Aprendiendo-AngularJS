@@ -1,0 +1,88 @@
+.tareas-container {
+  max-width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+.agregar-tarea {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-control {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+  font-size: 12px;
+  padding: 5px 10px;
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.tareas-list {
+  list-style: none;
+  padding: 0;
+}
+
+.tarea-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 5px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tarea-item.completada {
+  background-color: #d4edda;
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.tarea-nombre {
+  flex: 1;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.tarea-nombre:hover {
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+
+.sin-tareas {
+  text-align: center;
+  color: #6c757d;
+  font-style: italic;
+}

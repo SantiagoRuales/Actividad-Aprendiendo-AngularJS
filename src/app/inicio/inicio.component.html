@@ -1,0 +1,22 @@
+<div class="inicio-container">
+  <h1>{{ tituloApp | capitalizar }}</h1>
+  <p>Bienvenido a esta aplicación donde aprenderás los conceptos fundamentales de Angular.</p>
+  
+  <div class="ejercicios">
+    <h2>Ejercicios Implementados:</h2>
+    
+    <!-- Ejercicio 1: SaludoComponent -->
+    <app-saludo></app-saludo>
+    
+    <!-- Ejercicio 2: Lista de Tareas -->
+    <app-tareas></app-tareas>
+    
+    <!-- Ejercicio 5: Demostración del Pipe -->
+    <div class="pipe-demo">
+      <h2>Ejercicio 5: Pipe Personalizado</h2>
+      <p><strong>Texto original:</strong> "{{tituloApp}}"</p>
+      <p><strong>Con pipe capitalizar:</strong> "{{tituloApp | capitalizar}}"</p>
+      <p><strong>Otro ejemplo:</strong> "{{'hola mundo' | capitalizar}}"</p>
+    </div>
+  </div>
+</div>
